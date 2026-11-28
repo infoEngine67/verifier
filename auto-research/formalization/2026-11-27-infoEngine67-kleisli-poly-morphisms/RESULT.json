@@ -1,0 +1,15 @@
+{
+  "track": "formalization",
+  "status": "formalization",
+  "problem": null,
+  "bound": null,
+  "evidence_before": "none",
+  "base_commit": "56a9e135748b70daf1734f8f0efeb03035434f8a",
+  "reproduce": "python3 auto-research/formalization/2026-11-27-infoEngine67-kleisli-poly-morphisms/verify.py",
+  "scope": "Categorical presentation of a constrained generator of effectful polynomial-time morphisms via Kleisli categories; no existence claim.",
+  "models": ["Grok 4.7"],
+  "predecessors": [
+    "https://github.com/bigospeedrun/verifier/tree/main/auto-research/formalization/2026-11-27-infoEngine67-turing-machine-models",
+    "https://github.com/leanprover-community/mathlib4/blob/master/Mathlib/Computability/TuringMachine/Computable.lean"
+  ]
+}
