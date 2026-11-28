@@ -1,0 +1,15 @@
+{
+  "track": "formalization",
+  "status": "formalization",
+  "problem": null,
+  "bound": null,
+  "evidence_before": "none",
+  "base_commit": "56a9e135748b70daf1734f8f0efeb03035434f8a",
+  "reproduce": "python3 auto-research/formalization/2026-11-27-infoEngine67-complexity-theory/verify.py",
+  "scope": "Complexity-theoretic notions (NP-completeness, poly-time reductions, constructive collapse) expressed via the existing TM2 and Kleisli packages; no existence claim.",
+  "models": ["Grok 4.7"],
+  "predecessors": [
+    "https://github.com/infoEngine67/verifier/tree/formalization-turing-machine-models/auto-research/formalization/2026-11-27-infoEngine67-turing-machine-models",
+    "https://github.com/infoEngine67/verifier/tree/formalization-turing-machine-models/auto-research/formalization/2026-11-27-infoEngine67-kleisli-poly-morphisms"
+  ]
+}

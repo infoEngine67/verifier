@@ -1,0 +1,9 @@
+{
+  "algorithm": "sha256",
+  "sha256": {
+    "README.md": "b704204e8b80d4f6492d311df9f1be27e260296564b990ede8a182fd705b0947",
+    "RESULT.json": "254cbb096329e6ea188af299baede18eba154aa437e7ea3080c59b29288cc1dd",
+    "verify.py": "e5dd36ac043d46d7ba7506b6d10fb107d68b6fda80f664aed0cb360127151d63",
+    "NOTICE.md": "9dff1f465082987ccbf5328f29a1066e36031c0debb1a9c502f9dc1385f35527"
+  }
+}

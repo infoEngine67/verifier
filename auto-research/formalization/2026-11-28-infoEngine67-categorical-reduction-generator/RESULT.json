@@ -1,0 +1,16 @@
+{
+  "track": "formalization",
+  "status": "formalization",
+  "problem": null,
+  "bound": null,
+  "evidence_before": "none",
+  "base_commit": "56a9e135748b70daf1734f8f0efeb03035434f8a",
+  "reproduce": "python3 auto-research/formalization/2026-11-28-infoEngine67-categorical-reduction-generator/verify.py",
+  "scope": "Categorical organisation of the search for complexity-reducing morphisms; base-case solvers as generators; no general SAT claim.",
+  "models": ["Grok 4.7"],
+  "predecessors": [
+    "https://github.com/infoEngine67/verifier/tree/formalization-turing-machine-models/auto-research/formalization/2026-11-27-infoEngine67-kleisli-poly-morphisms",
+    "https://github.com/infoEngine67/verifier/tree/formalization-turing-machine-models/auto-research/formalization/2026-11-28-infoEngine67-easy-sat-fragments",
+    "https://github.com/infoEngine67/verifier/tree/formalization-turing-machine-models/auto-research/formalization/2026-11-27-infoEngine67-overnight-meta-search"
+  ]
+}
