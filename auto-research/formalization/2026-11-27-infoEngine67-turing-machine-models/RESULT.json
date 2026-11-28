@@ -1,0 +1,17 @@
+{
+  "track": "formalization",
+  "status": "formalization",
+  "problem": null,
+  "bound": null,
+  "evidence_before": "none",
+  "base_commit": "56a9e135748b70daf1734f8f0efeb03035434f8a",
+  "reproduce": "python3 auto-research/formalization/2026-11-27-infoEngine67-turing-machine-models/verify.py",
+  "scope": "Status record of Mathlib Turing-machine models and the open P vs NP hypothesis; no resolution claimed.",
+  "models": ["Grok 4.7"],
+  "predecessors": [
+    "https://github.com/leanprover-community/mathlib4/blob/master/Mathlib/Computability/TuringMachine/PostTuringMachine.lean",
+    "https://github.com/leanprover-community/mathlib4/blob/master/Mathlib/Computability/TuringMachine/StackTuringMachine.lean",
+    "https://github.com/leanprover-community/mathlib4/blob/master/Mathlib/Computability/TuringMachine/Computable.lean",
+    "https://github.com/leanprover-community/mathlib4/issues/35366"
+  ]
+}
